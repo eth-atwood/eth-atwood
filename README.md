@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @eth-atwood
-- 👀 I’m interested in nutrition, financial literacy, fintech, traveltech, sustainability, web3, intersection of tech, art and nature
-- 🌱 I’m currently learning javascript, python
-- 💞️ I’m looking to collaborate
+- I'm an AI product manager
+- Most of my code is in private repos
 - 📫 ethatwood@gmail.com
 
 <!---
