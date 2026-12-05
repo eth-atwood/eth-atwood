@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @eth-atwood
-- I'm an AI product manager
+- I'm a product manager
 - Most of my code is in private repos
 - 📫 ethatwood@gmail.com
 
